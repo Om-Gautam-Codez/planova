@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "createdAt": "2026-11-02T10:25:14.449Z",
+    "updatedAt": "2026-11-02T10:25:14.449Z",
+    "version": 1
+  },
+  "identity": {
+    "name": "planova",
+    "path": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\planova",
+    "types": [
+      "Node.js / JavaScript project",
+      "Vite build tool",
+      "Tailwind CSS"
+    ],
+    "entryPoint": "Not detected yet"
+  },
+  "understanding": {
+    "runtime": "package.json found",
+    "packageManager": "package-lock.json found",
+    "hasDependencies": true
+  },
+  "rules": [
+    "Do not touch node_modules or .git",
+    "Always use local, offline resources"
+  ],
+  "state": {
+    "currentFocus": "Initial setup",
+    "lastAction": "Memory bootstrapped automatically"
+  }
+}
